@@ -1,3 +1,4 @@
+# Entry program for a make.fun one-word contest.
 LINE = "Moanday"
 
 
